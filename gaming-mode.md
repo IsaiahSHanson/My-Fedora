@@ -17,7 +17,7 @@ This document explains:
 
 ```bash
 sudo sh -c '
-supergfxctl -m dedicated &&
+supergfxctl -m AsusMuxDgpu &&
 asusctl profile set Performance &&
 tuned-adm profile balanced &&
 powerprofilesctl set performance &&
@@ -51,7 +51,7 @@ reboot
 
 ```bash
 sudo sh -c '
-supergfxctl -m hybrid &&
+supergfxctl -m Hybrid &&
 asusctl profile set Balanced &&
 tuned-adm profile balanced-battery &&
 powerprofilesctl set balanced &&
